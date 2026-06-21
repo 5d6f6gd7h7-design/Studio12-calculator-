@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio 12 Quotation</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f0f0f0;margin:0;padding:20px}
+.msg{background:#fff;border-radius:12px;padding:24px;text-align:center;max-width:400px;margin:40px auto}
+h2{color:#1A1A1A;margin-bottom:12px}
+p{color:#666;font-size:14px;line-height:1.6}
+a{display:block;background:#B59A72;color:#fff;text-decoration:none;border-radius:10px;padding:14px;font-weight:700;margin-top:16px;font-size:15px}
+</style>
+</head>
+<body>
+<div class="msg">
+<h2>Loading quotation...</h2>
+<p>If nothing appears, go back to the calculator and try again.</p>
+<a href="index.html">Back to Calculator</a>
+</div>
+<script>
+var q = sessionStorage.getItem('quote');
+if(q){
+  document.open();
+  document.write(q);
+  document.close();
+}
+</script>
+</body></html>
